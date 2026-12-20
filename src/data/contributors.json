@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-13T03:17:12Z",
+  "generated_at": "2026-12-20T03:16:31Z",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-13"
+    "start": "2026-11-20",
+    "end": "2026-12-20"
   },
   "summary": {
-    "active_contributors": 327,
-    "active_contributors_60d": 552,
-    "active_contributors_365d": 2401,
-    "new_contributors": 286,
-    "total_commits": 2254,
-    "total_commits_60d": 4035,
-    "total_commits_365d": 20201,
-    "total_prs_merged": 1673,
-    "total_prs_merged_60d": 2883,
-    "total_prs_merged_365d": 12359,
+    "active_contributors": 300,
+    "active_contributors_60d": 544,
+    "active_contributors_365d": 2407,
+    "new_contributors": 261,
+    "total_commits": 2118,
+    "total_commits_60d": 4133,
+    "total_commits_365d": 20276,
+    "total_prs_merged": 1585,
+    "total_prs_merged_60d": 3011,
+    "total_prs_merged_365d": 12497,
     "total_issues_opened": 636,
-    "total_issues_closed": 359,
-    "bus_factor": 13,
-    "bus_factor_60d": 14,
-    "bus_factor_365d": 13,
-    "review_participation_rate": 0.5511057979677226,
-    "active_repos": 23,
-    "total_discussions": 17,
+    "total_issues_closed": 390,
+    "bus_factor": 15,
+    "bus_factor_60d": 15,
+    "bus_factor_365d": 14,
+    "review_participation_rate": 0.5394321766561514,
+    "active_repos": 22,
+    "total_discussions": 11,
     "discussion_answer_rate": 0
   },
   "top_contributors": [
@@ -32,18 +32,18 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/1264109?v=4",
       "company": "Cloud Native Computing Foundation",
       "location": "Ann Arbor, MI",
-      "commits_30d": 191,
-      "commits_60d": 376,
-      "commits_365d": 4436,
-      "prs_merged_30d": 113,
-      "prs_merged_60d": 209,
-      "prs_merged_365d": 1475,
-      "issues_opened_30d": 4,
+      "commits_30d": 196,
+      "commits_60d": 401,
+      "commits_365d": 4421,
+      "prs_merged_30d": 126,
+      "prs_merged_60d": 230,
+      "prs_merged_365d": 1488,
+      "issues_opened_30d": 3,
       "issues_opened_60d": 14,
-      "issues_opened_365d": 569,
+      "issues_opened_365d": 566,
       "discussion_posts_30d": 1,
       "discussion_posts_60d": 1,
-      "discussion_posts_365d": 48,
+      "discussion_posts_365d": 45,
       "repos_active": [
         "get-aurora-dev/common",
         "projectbluefin/bluefin-mcp",
@@ -60,71 +60,17 @@
       "is_bot": false
     },
     {
-      "login": "juanresendiz813",
-      "name": "Juan Resendiz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/50384386?v=4",
-      "location": "FLA USA",
-      "commits_30d": 119,
-      "commits_60d": 129,
-      "commits_365d": 142,
-      "prs_merged_30d": 80,
-      "prs_merged_60d": 87,
-      "prs_merged_365d": 92,
-      "issues_opened_30d": 16,
-      "issues_opened_60d": 16,
-      "issues_opened_365d": 16,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 0,
-      "repos_active": [
-        "projectbluefin/common",
-        "projectbluefin/dakota",
-        "projectbluefin/documentation",
-        "projectbluefin/iso",
-        "ublue-os/bazzite",
-        "ublue-os/bluefin",
-        "ublue-os/bluefin-lts"
-      ],
-      "is_bot": false
-    },
-    {
-      "login": "Danathar",
-      "name": "Danathar",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6772335?v=4",
-      "commits_30d": 108,
-      "commits_60d": 169,
-      "commits_365d": 217,
-      "prs_merged_30d": 27,
-      "prs_merged_60d": 36,
-      "prs_merged_365d": 77,
-      "issues_opened_30d": 53,
-      "issues_opened_60d": 67,
-      "issues_opened_365d": 77,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 2,
-      "repos_active": [
-        "projectbluefin/common",
-        "projectbluefin/dakota",
-        "projectbluefin/documentation",
-        "projectbluefin/finpilot",
-        "projectbluefin/iso",
-        "projectbluefin/website"
-      ],
-      "is_bot": false
-    },
-    {
       "login": "KyleGospo",
       "name": "Kyle Gospodnetich",
       "avatar_url": "https://avatars.githubusercontent.com/u/10704358?v=4",
       "company": "Microsoft",
       "location": "San Francisco Bay Area",
-      "commits_30d": 82,
-      "commits_60d": 305,
-      "commits_365d": 1348,
-      "prs_merged_30d": 10,
-      "prs_merged_60d": 30,
-      "prs_merged_365d": 90,
+      "commits_30d": 79,
+      "commits_60d": 243,
+      "commits_365d": 1311,
+      "prs_merged_30d": 7,
+      "prs_merged_60d": 28,
+      "prs_merged_365d": 91,
       "issues_opened_30d": 0,
       "issues_opened_60d": 0,
       "issues_opened_365d": 10,
@@ -148,15 +94,15 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/80410025?v=4",
       "company": "looking for work",
       "location": "Germany",
-      "commits_30d": 74,
-      "commits_60d": 111,
-      "commits_365d": 707,
-      "prs_merged_30d": 61,
-      "prs_merged_60d": 99,
-      "prs_merged_365d": 614,
-      "issues_opened_30d": 33,
-      "issues_opened_60d": 52,
-      "issues_opened_365d": 153,
+      "commits_30d": 79,
+      "commits_60d": 121,
+      "commits_365d": 683,
+      "prs_merged_30d": 66,
+      "prs_merged_60d": 110,
+      "prs_merged_365d": 610,
+      "issues_opened_30d": 26,
+      "issues_opened_60d": 51,
+      "issues_opened_365d": 152,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 1,
@@ -177,27 +123,53 @@
       "is_bot": false
     },
     {
-      "login": "HuntedRaven7",
-      "name": "Quinn!",
-      "avatar_url": "https://avatars.githubusercontent.com/u/128195750?v=4",
-      "location": "Maple Mountains",
-      "commits_30d": 66,
-      "commits_60d": 69,
-      "commits_365d": 78,
-      "prs_merged_30d": 21,
-      "prs_merged_60d": 24,
-      "prs_merged_365d": 29,
-      "issues_opened_30d": 3,
-      "issues_opened_60d": 3,
-      "issues_opened_365d": 5,
+      "login": "Danathar",
+      "name": "Danathar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6772335?v=4",
+      "commits_30d": 73,
+      "commits_60d": 179,
+      "commits_365d": 227,
+      "prs_merged_30d": 17,
+      "prs_merged_60d": 39,
+      "prs_merged_365d": 80,
+      "issues_opened_30d": 50,
+      "issues_opened_60d": 76,
+      "issues_opened_365d": 86,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 2,
+      "repos_active": [
+        "projectbluefin/common",
+        "projectbluefin/dakota",
+        "projectbluefin/documentation",
+        "projectbluefin/finpilot",
+        "projectbluefin/iso",
+        "projectbluefin/website"
+      ],
+      "is_bot": false
+    },
+    {
+      "login": "juanresendiz813",
+      "name": "Juan Resendiz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50384386?v=4",
+      "location": "FLA USA",
+      "commits_30d": 67,
+      "commits_60d": 132,
+      "commits_365d": 145,
+      "prs_merged_30d": 46,
+      "prs_merged_60d": 89,
+      "prs_merged_365d": 94,
+      "issues_opened_30d": 15,
+      "issues_opened_60d": 16,
+      "issues_opened_365d": 16,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
       "repos_active": [
         "projectbluefin/common",
         "projectbluefin/dakota",
-        "ublue-os/akmods",
-        "ublue-os/aurora",
+        "projectbluefin/documentation",
+        "projectbluefin/iso",
         "ublue-os/bazzite",
         "ublue-os/bluefin",
         "ublue-os/bluefin-lts"
@@ -206,9 +178,9 @@
     },
     {
       "login": "Jorge Castro",
-      "commits_30d": 54,
-      "commits_60d": 63,
-      "commits_365d": 1221,
+      "commits_30d": 59,
+      "commits_60d": 66,
+      "commits_365d": 1226,
       "prs_merged_30d": 0,
       "prs_merged_60d": 0,
       "prs_merged_365d": 0,
@@ -229,18 +201,122 @@
       "is_bot": false
     },
     {
+      "login": "HuntedRaven7",
+      "name": "Quinn!",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128195750?v=4",
+      "location": "Maple Mountains",
+      "commits_30d": 41,
+      "commits_60d": 69,
+      "commits_365d": 79,
+      "prs_merged_30d": 18,
+      "prs_merged_60d": 23,
+      "prs_merged_365d": 29,
+      "issues_opened_30d": 2,
+      "issues_opened_60d": 3,
+      "issues_opened_365d": 5,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 0,
+      "repos_active": [
+        "projectbluefin/common",
+        "projectbluefin/dakota",
+        "ublue-os/akmods",
+        "ublue-os/aurora",
+        "ublue-os/bazzite",
+        "ublue-os/bluefin",
+        "ublue-os/bluefin-lts"
+      ],
+      "is_bot": false
+    },
+    {
       "login": "Karibhou",
       "avatar_url": "https://avatars.githubusercontent.com/u/157208370?v=4",
       "location": "Périgueux / France",
-      "commits_30d": 41,
-      "commits_60d": 50,
-      "commits_365d": 50,
-      "prs_merged_30d": 34,
-      "prs_merged_60d": 41,
-      "prs_merged_365d": 41,
+      "commits_30d": 40,
+      "commits_60d": 56,
+      "commits_365d": 56,
+      "prs_merged_30d": 33,
+      "prs_merged_60d": 47,
+      "prs_merged_365d": 47,
       "issues_opened_30d": 0,
       "issues_opened_60d": 0,
       "issues_opened_365d": 1,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 0,
+      "repos_active": [
+        "projectbluefin/common",
+        "projectbluefin/documentation",
+        "projectbluefin/finpilot",
+        "projectbluefin/website"
+      ],
+      "is_bot": false
+    },
+    {
+      "login": "repires",
+      "name": "Renato Pires",
+      "avatar_url": "https://avatars.githubusercontent.com/u/867660?v=4",
+      "location": "Calgary,AB - Canada",
+      "commits_30d": 28,
+      "commits_60d": 28,
+      "commits_365d": 45,
+      "prs_merged_30d": 26,
+      "prs_merged_60d": 26,
+      "prs_merged_365d": 45,
+      "issues_opened_30d": 35,
+      "issues_opened_60d": 35,
+      "issues_opened_365d": 46,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 1,
+      "repos_active": [
+        "projectbluefin/common",
+        "projectbluefin/dakota",
+        "projectbluefin/documentation",
+        "projectbluefin/website",
+        "ublue-os/bazzite",
+        "ublue-os/bluefin",
+        "ublue-os/bluefin-lts"
+      ],
+      "is_bot": false
+    },
+    {
+      "login": "RoyalOughtness",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129108030?v=4",
+      "commits_30d": 27,
+      "commits_60d": 65,
+      "commits_365d": 200,
+      "prs_merged_30d": 27,
+      "prs_merged_60d": 64,
+      "prs_merged_365d": 210,
+      "issues_opened_30d": 2,
+      "issues_opened_60d": 8,
+      "issues_opened_365d": 34,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 0,
+      "repos_active": [
+        "blue-build/cli",
+        "blue-build/github-action",
+        "secureblue/secureblue"
+      ],
+      "is_bot": false
+    },
+    {
+      "login": "j1mc",
+      "name": "Jim Campbell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/718362?v=4",
+      "company": "DRW",
+      "location": "Chicago, IL",
+      "commits_30d": 26,
+      "commits_60d": 28,
+      "commits_365d": 28,
+      "prs_merged_30d": 23,
+      "prs_merged_60d": 25,
+      "prs_merged_365d": 25,
+      "issues_opened_30d": 0,
+      "issues_opened_60d": 0,
+      "issues_opened_365d": 0,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
@@ -257,16 +333,16 @@
       "name": "inffy",
       "avatar_url": "https://avatars.githubusercontent.com/u/10782843?v=4",
       "location": "Finland",
-      "commits_30d": 31,
-      "commits_60d": 42,
-      "commits_365d": 291,
-      "prs_merged_30d": 36,
-      "prs_merged_60d": 48,
-      "prs_merged_365d": 194,
-      "issues_opened_30d": 9,
-      "issues_opened_60d": 9,
-      "issues_opened_365d": 36,
-      "discussion_posts_30d": 1,
+      "commits_30d": 24,
+      "commits_60d": 44,
+      "commits_365d": 281,
+      "prs_merged_30d": 27,
+      "prs_merged_60d": 50,
+      "prs_merged_365d": 189,
+      "issues_opened_30d": 8,
+      "issues_opened_60d": 11,
+      "issues_opened_365d": 34,
+      "discussion_posts_30d": 0,
       "discussion_posts_60d": 1,
       "discussion_posts_365d": 9,
       "repos_active": [
@@ -277,84 +353,7 @@
         "ublue-os/akmods",
         "ublue-os/aurora",
         "ublue-os/bluefin",
-        "ublue-os/bluefin-lts",
         "ublue-os/main"
-      ],
-      "is_bot": false
-    },
-    {
-      "login": "RoyalOughtness",
-      "avatar_url": "https://avatars.githubusercontent.com/u/129108030?v=4",
-      "commits_30d": 30,
-      "commits_60d": 73,
-      "commits_365d": 206,
-      "prs_merged_30d": 30,
-      "prs_merged_60d": 72,
-      "prs_merged_365d": 216,
-      "issues_opened_30d": 1,
-      "issues_opened_60d": 8,
-      "issues_opened_365d": 34,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 0,
-      "repos_active": [
-        "blue-build/cli",
-        "blue-build/github-action",
-        "secureblue/secureblue"
-      ],
-      "is_bot": false
-    },
-    {
-      "login": "repires",
-      "name": "Renato Pires",
-      "avatar_url": "https://avatars.githubusercontent.com/u/867660?v=4",
-      "location": "Calgary,AB - Canada",
-      "commits_30d": 23,
-      "commits_60d": 23,
-      "commits_365d": 40,
-      "prs_merged_30d": 21,
-      "prs_merged_60d": 21,
-      "prs_merged_365d": 40,
-      "issues_opened_30d": 34,
-      "issues_opened_60d": 34,
-      "issues_opened_365d": 45,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 1,
-      "repos_active": [
-        "projectbluefin/common",
-        "projectbluefin/dakota",
-        "projectbluefin/documentation",
-        "projectbluefin/website",
-        "ublue-os/bazzite",
-        "ublue-os/bluefin",
-        "ublue-os/bluefin-lts"
-      ],
-      "is_bot": false
-    },
-    {
-      "login": "j1mc",
-      "name": "Jim Campbell",
-      "avatar_url": "https://avatars.githubusercontent.com/u/718362?v=4",
-      "company": "DRW",
-      "location": "Chicago, IL",
-      "commits_30d": 22,
-      "commits_60d": 24,
-      "commits_365d": 24,
-      "prs_merged_30d": 19,
-      "prs_merged_60d": 21,
-      "prs_merged_365d": 21,
-      "issues_opened_30d": 0,
-      "issues_opened_60d": 0,
-      "issues_opened_365d": 0,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 0,
-      "repos_active": [
-        "projectbluefin/common",
-        "projectbluefin/documentation",
-        "projectbluefin/finpilot",
-        "projectbluefin/website"
       ],
       "is_bot": false
     },
@@ -363,13 +362,13 @@
       "name": "Ahmed Adan",
       "avatar_url": "https://avatars.githubusercontent.com/u/1892225?v=4",
       "location": "Ottawa, Ontario, Canada",
-      "commits_30d": 21,
-      "commits_60d": 43,
-      "commits_365d": 219,
-      "prs_merged_30d": 21,
-      "prs_merged_60d": 43,
-      "prs_merged_365d": 166,
-      "issues_opened_30d": 4,
+      "commits_30d": 23,
+      "commits_60d": 42,
+      "commits_365d": 222,
+      "prs_merged_30d": 23,
+      "prs_merged_60d": 42,
+      "prs_merged_365d": 169,
+      "issues_opened_30d": 3,
       "issues_opened_60d": 5,
       "issues_opened_365d": 10,
       "discussion_posts_30d": 0,
@@ -385,20 +384,51 @@
       "is_bot": false
     },
     {
+      "login": "hanthor",
+      "name": "James Reilly",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5840441?v=4",
+      "location": "India",
+      "commits_30d": 17,
+      "commits_60d": 20,
+      "commits_365d": 226,
+      "prs_merged_30d": 13,
+      "prs_merged_60d": 16,
+      "prs_merged_365d": 121,
+      "issues_opened_30d": 17,
+      "issues_opened_60d": 30,
+      "issues_opened_365d": 82,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 1,
+      "repos_active": [
+        "get-aurora-dev/common",
+        "projectbluefin/bluefin-mcp",
+        "projectbluefin/common",
+        "projectbluefin/dakota",
+        "projectbluefin/documentation",
+        "projectbluefin/finpilot",
+        "projectbluefin/iso",
+        "projectbluefin/website",
+        "ublue-os/bluefin",
+        "ublue-os/bluefin-lts"
+      ],
+      "is_bot": false
+    },
+    {
       "login": "tulilirockz",
       "name": "Tulip Blossom",
       "avatar_url": "https://avatars.githubusercontent.com/u/120808662?v=4",
       "company": "Chainguard",
       "location": "Brazil",
       "commits_30d": 17,
-      "commits_60d": 21,
-      "commits_365d": 481,
+      "commits_60d": 18,
+      "commits_365d": 418,
       "prs_merged_30d": 8,
       "prs_merged_60d": 9,
-      "prs_merged_365d": 150,
+      "prs_merged_365d": 138,
       "issues_opened_30d": 6,
       "issues_opened_60d": 6,
-      "issues_opened_365d": 27,
+      "issues_opened_365d": 21,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
@@ -415,43 +445,18 @@
       "is_bot": false
     },
     {
-      "login": "kylerankin",
-      "name": "Kyle Rankin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12127877?v=4",
-      "commits_30d": 15,
-      "commits_60d": 43,
-      "commits_365d": 116,
-      "prs_merged_30d": 13,
-      "prs_merged_60d": 43,
-      "prs_merged_365d": 101,
-      "issues_opened_30d": 1,
-      "issues_opened_60d": 2,
-      "issues_opened_365d": 2,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 0,
-      "repos_active": [
-        "projectbluefin/common",
-        "projectbluefin/dakota",
-        "projectbluefin/documentation",
-        "projectbluefin/finpilot",
-        "projectbluefin/website"
-      ],
-      "is_bot": false
-    },
-    {
       "login": "HastD",
       "name": "Daniel Hast",
       "avatar_url": "https://avatars.githubusercontent.com/u/32797673?v=4",
-      "commits_30d": 15,
-      "commits_60d": 42,
-      "commits_365d": 237,
-      "prs_merged_30d": 15,
-      "prs_merged_60d": 42,
-      "prs_merged_365d": 245,
+      "commits_30d": 16,
+      "commits_60d": 39,
+      "commits_365d": 239,
+      "prs_merged_30d": 16,
+      "prs_merged_60d": 39,
+      "prs_merged_365d": 247,
       "issues_opened_30d": 1,
       "issues_opened_60d": 2,
-      "issues_opened_365d": 22,
+      "issues_opened_365d": 21,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
@@ -468,12 +473,12 @@
       "name": "Jill Fiore",
       "avatar_url": "https://avatars.githubusercontent.com/u/10499845?v=4",
       "location": "Floating above Earth",
-      "commits_30d": 13,
-      "commits_60d": 23,
-      "commits_365d": 167,
-      "prs_merged_30d": 10,
-      "prs_merged_60d": 20,
-      "prs_merged_365d": 152,
+      "commits_30d": 16,
+      "commits_60d": 28,
+      "commits_365d": 168,
+      "prs_merged_30d": 13,
+      "prs_merged_60d": 25,
+      "prs_merged_365d": 153,
       "issues_opened_30d": 1,
       "issues_opened_60d": 1,
       "issues_opened_365d": 3,
@@ -494,16 +499,41 @@
       "is_bot": false
     },
     {
+      "login": "kylerankin",
+      "name": "Kyle Rankin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12127877?v=4",
+      "commits_30d": 15,
+      "commits_60d": 46,
+      "commits_365d": 119,
+      "prs_merged_30d": 13,
+      "prs_merged_60d": 45,
+      "prs_merged_365d": 104,
+      "issues_opened_30d": 1,
+      "issues_opened_60d": 2,
+      "issues_opened_365d": 2,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 0,
+      "repos_active": [
+        "projectbluefin/common",
+        "projectbluefin/dakota",
+        "projectbluefin/documentation",
+        "projectbluefin/finpilot",
+        "projectbluefin/website"
+      ],
+      "is_bot": false
+    },
+    {
       "login": "marczuverink",
       "name": "Marc Zuverink",
       "avatar_url": "https://avatars.githubusercontent.com/u/42319090?v=4",
       "location": "Kalamazoo, Mi",
-      "commits_30d": 12,
-      "commits_60d": 12,
-      "commits_365d": 12,
-      "prs_merged_30d": 9,
-      "prs_merged_60d": 9,
-      "prs_merged_365d": 9,
+      "commits_30d": 13,
+      "commits_60d": 13,
+      "commits_365d": 13,
+      "prs_merged_30d": 10,
+      "prs_merged_60d": 10,
+      "prs_merged_365d": 10,
       "issues_opened_30d": 0,
       "issues_opened_60d": 0,
       "issues_opened_365d": 1,
@@ -519,72 +549,17 @@
       "is_bot": false
     },
     {
-      "login": "hanthor",
-      "name": "James Reilly",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5840441?v=4",
-      "location": "India",
-      "commits_30d": 10,
-      "commits_60d": 13,
-      "commits_365d": 224,
-      "prs_merged_30d": 6,
-      "prs_merged_60d": 9,
-      "prs_merged_365d": 115,
-      "issues_opened_30d": 16,
-      "issues_opened_60d": 27,
-      "issues_opened_365d": 79,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 1,
-      "repos_active": [
-        "get-aurora-dev/common",
-        "projectbluefin/bluefin-mcp",
-        "projectbluefin/common",
-        "projectbluefin/dakota",
-        "projectbluefin/documentation",
-        "projectbluefin/finpilot",
-        "projectbluefin/iso",
-        "projectbluefin/website",
-        "ublue-os/bluefin",
-        "ublue-os/bluefin-lts"
-      ],
-      "is_bot": false
-    },
-    {
-      "login": "bashilias",
-      "name": "Ilias",
-      "avatar_url": "https://avatars.githubusercontent.com/u/95102888?v=4",
-      "location": "🌍",
-      "commits_30d": 9,
-      "commits_60d": 9,
-      "commits_365d": 10,
-      "prs_merged_30d": 9,
-      "prs_merged_60d": 9,
-      "prs_merged_365d": 10,
-      "issues_opened_30d": 4,
-      "issues_opened_60d": 4,
-      "issues_opened_365d": 5,
-      "discussion_posts_30d": 0,
-      "discussion_posts_60d": 0,
-      "discussion_posts_365d": 0,
-      "repos_active": [
-        "get-aurora-dev/common",
-        "ublue-os/aurora",
-        "ublue-os/bluefin"
-      ],
-      "is_bot": false
-    },
-    {
       "login": "bsherman",
       "name": "Benjamin Sherman",
       "avatar_url": "https://avatars.githubusercontent.com/u/60557?v=4",
       "company": "Red Hat",
       "location": "Iowa, USA",
-      "commits_30d": 8,
-      "commits_60d": 21,
-      "commits_365d": 96,
-      "prs_merged_30d": 8,
-      "prs_merged_60d": 21,
-      "prs_merged_365d": 94,
+      "commits_30d": 11,
+      "commits_60d": 27,
+      "commits_365d": 102,
+      "prs_merged_30d": 11,
+      "prs_merged_60d": 27,
+      "prs_merged_365d": 100,
       "issues_opened_30d": 2,
       "issues_opened_60d": 3,
       "issues_opened_365d": 16,
@@ -603,38 +578,38 @@
       "is_bot": false
     },
     {
-      "login": "gmpinder",
-      "name": "Gerald Pinder",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4626052?v=4",
-      "commits_30d": 8,
-      "commits_60d": 41,
-      "commits_365d": 156,
+      "login": "scanner",
+      "name": "Scanner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110038?v=4",
+      "company": "Apricot Systematic",
+      "commits_30d": 10,
+      "commits_60d": 10,
+      "commits_365d": 52,
       "prs_merged_30d": 0,
-      "prs_merged_60d": 4,
-      "prs_merged_365d": 40,
+      "prs_merged_60d": 0,
+      "prs_merged_365d": 0,
       "issues_opened_30d": 0,
-      "issues_opened_60d": 1,
-      "issues_opened_365d": 4,
+      "issues_opened_60d": 0,
+      "issues_opened_365d": 0,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
       "repos_active": [
-        "blue-build/base-images",
-        "blue-build/cli",
-        "blue-build/github-action",
-        "blue-build/modules"
+        "projectbluefin/documentation",
+        "projectbluefin/finpilot",
+        "projectbluefin/website"
       ],
       "is_bot": false
     },
     {
       "login": "dtg01100",
       "avatar_url": "https://avatars.githubusercontent.com/u/11304019?v=4",
-      "commits_30d": 7,
-      "commits_60d": 7,
-      "commits_365d": 76,
-      "prs_merged_30d": 7,
-      "prs_merged_60d": 7,
-      "prs_merged_365d": 70,
+      "commits_30d": 10,
+      "commits_60d": 10,
+      "commits_365d": 79,
+      "prs_merged_30d": 10,
+      "prs_merged_60d": 10,
+      "prs_merged_365d": 73,
       "issues_opened_30d": 0,
       "issues_opened_60d": 0,
       "issues_opened_365d": 1,
@@ -651,16 +626,40 @@
       "is_bot": false
     },
     {
+      "login": "gmpinder",
+      "name": "Gerald Pinder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4626052?v=4",
+      "commits_30d": 10,
+      "commits_60d": 43,
+      "commits_365d": 157,
+      "prs_merged_30d": 2,
+      "prs_merged_60d": 6,
+      "prs_merged_365d": 41,
+      "issues_opened_30d": 0,
+      "issues_opened_60d": 1,
+      "issues_opened_365d": 4,
+      "discussion_posts_30d": 0,
+      "discussion_posts_60d": 0,
+      "discussion_posts_365d": 0,
+      "repos_active": [
+        "blue-build/base-images",
+        "blue-build/cli",
+        "blue-build/github-action",
+        "blue-build/modules"
+      ],
+      "is_bot": false
+    },
+    {
       "login": "hecknt",
       "name": "Hec",
       "avatar_url": "https://avatars.githubusercontent.com/u/64450239?v=4",
       "location": "Earth",
-      "commits_30d": 7,
-      "commits_60d": 8,
-      "commits_365d": 81,
-      "prs_merged_30d": 7,
-      "prs_merged_60d": 8,
-      "prs_merged_365d": 31,
+      "commits_30d": 9,
+      "commits_60d": 11,
+      "commits_365d": 84,
+      "prs_merged_30d": 9,
+      "prs_merged_60d": 11,
+      "prs_merged_365d": 33,
       "issues_opened_30d": 0,
       "issues_opened_60d": 0,
       "issues_opened_365d": 15,
@@ -674,23 +673,26 @@
       "is_bot": false
     },
     {
-      "login": "andy10115",
-      "name": "Andy East",
-      "avatar_url": "https://avatars.githubusercontent.com/u/162940559?v=4",
+      "login": "bashilias",
+      "name": "Ilias",
+      "avatar_url": "https://avatars.githubusercontent.com/u/95102888?v=4",
+      "location": "🌍",
       "commits_30d": 5,
-      "commits_60d": 5,
-      "commits_365d": 29,
+      "commits_60d": 9,
+      "commits_365d": 10,
       "prs_merged_30d": 5,
-      "prs_merged_60d": 5,
-      "prs_merged_365d": 28,
-      "issues_opened_30d": 0,
-      "issues_opened_60d": 0,
-      "issues_opened_365d": 3,
+      "prs_merged_60d": 9,
+      "prs_merged_365d": 10,
+      "issues_opened_30d": 4,
+      "issues_opened_60d": 4,
+      "issues_opened_365d": 5,
       "discussion_posts_30d": 0,
       "discussion_posts_60d": 0,
       "discussion_posts_365d": 0,
       "repos_active": [
-        "ublue-os/bazzite"
+        "get-aurora-dev/common",
+        "ublue-os/aurora",
+        "ublue-os/bluefin"
       ],
       "is_bot": false
     }
@@ -698,26 +700,25 @@
   "repos": [
     {
       "name": "ublue-os/bluefin",
-      "commits_30d": 164,
-      "commits_60d": 240,
-      "commits_365d": 889,
+      "commits_30d": 108,
+      "commits_60d": 248,
+      "commits_365d": 878,
       "unique_human_authors_30d": 8,
-      "prs_merged_30d": 164,
-      "prs_merged_60d": 240,
-      "prs_merged_365d": 880,
-      "issues_opened_30d": 28,
-      "issues_opened_60d": 39,
-      "issues_opened_365d": 216,
-      "bus_factor": 2,
+      "prs_merged_30d": 111,
+      "prs_merged_60d": 248,
+      "prs_merged_365d": 869,
+      "issues_opened_30d": 27,
+      "issues_opened_60d": 41,
+      "issues_opened_365d": 209,
+      "bus_factor": 3,
       "bus_factor_60d": 3,
       "bus_factor_365d": 9,
-      "bot_commits_30d": 117,
-      "human_commits_30d": 47,
-      "human_commits_60d": 59,
-      "human_commits_365d": 157,
-      "active_weeks_streak": 11,
+      "bot_commits_30d": 80,
+      "human_commits_30d": 28,
+      "human_commits_60d": 62,
+      "human_commits_365d": 153,
+      "active_weeks_streak": 12,
       "weekly_commits_52w": [
-        17,
         18,
         36,
         37,
@@ -768,16 +769,17 @@
         65,
         35,
         30,
-        19
+        19,
+        10
       ],
       "commits_by_day_of_week": {
-        "Friday": 510,
+        "Friday": 511,
         "Monday": 499,
         "Saturday": 457,
         "Sunday": 602,
-        "Thursday": 430,
-        "Tuesday": 412,
-        "Wednesday": 420
+        "Thursday": 433,
+        "Tuesday": 415,
+        "Wednesday": 423
       },
       "contribution_heatmap": [
         [
@@ -1063,7 +1065,7 @@
         [
           2,
           8,
-          11
+          12
         ],
         [
           2,
@@ -1108,7 +1110,7 @@
         [
           2,
           17,
-          21
+          22
         ],
         [
           2,
@@ -1123,7 +1125,7 @@
         [
           2,
           20,
-          15
+          16
         ],
         [
           2,
@@ -1153,7 +1155,7 @@
         [
           3,
           2,
-          11
+          12
         ],
         [
           3,
@@ -1238,7 +1240,7 @@
         [
           3,
           19,
-          21
+          22
         ],
         [
           3,
@@ -1248,7 +1250,7 @@
         [
           3,
           21,
-          21
+          22
         ],
         [
           3,
@@ -1298,7 +1300,7 @@
         [
           4,
           7,
-          15
+          16
         ],
         [
           4,
@@ -1343,7 +1345,7 @@
         [
           4,
           16,
-          20
+          21
         ],
         [
           4,
@@ -1373,7 +1375,7 @@
         [
           4,
           22,
-          26
+          27
         ],
         [
           4,
@@ -1393,7 +1395,7 @@
         [
           5,
           2,
-          18
+          19
         ],
         [
           5,
@@ -1625,26 +1627,25 @@
     },
     {
       "name": "ublue-os/bluefin-lts",
-      "commits_30d": 297,
-      "commits_60d": 637,
-      "commits_365d": 2306,
+      "commits_30d": 191,
+      "commits_60d": 611,
+      "commits_365d": 2320,
       "unique_human_authors_30d": 5,
-      "prs_merged_30d": 144,
-      "prs_merged_60d": 314,
-      "prs_merged_365d": 1327,
-      "issues_opened_30d": 16,
-      "issues_opened_60d": 16,
-      "issues_opened_365d": 72,
+      "prs_merged_30d": 95,
+      "prs_merged_60d": 301,
+      "prs_merged_365d": 1328,
+      "issues_opened_30d": 15,
+      "issues_opened_60d": 17,
+      "issues_opened_365d": 69,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 5,
-      "bot_commits_30d": 166,
-      "human_commits_30d": 131,
-      "human_commits_60d": 131,
+      "bot_commits_30d": 116,
+      "human_commits_30d": 75,
+      "human_commits_60d": 135,
       "human_commits_365d": 371,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        5,
         5,
         23,
         32,
@@ -1695,16 +1696,17 @@
         110,
         40,
         64,
-        43
+        44,
+        27
       ],
       "commits_by_day_of_week": {
-        "Friday": 304,
-        "Monday": 317,
-        "Saturday": 291,
-        "Sunday": 331,
-        "Thursday": 309,
-        "Tuesday": 278,
-        "Wednesday": 318
+        "Friday": 306,
+        "Monday": 319,
+        "Saturday": 293,
+        "Sunday": 332,
+        "Thursday": 312,
+        "Tuesday": 279,
+        "Wednesday": 321
       },
       "contribution_heatmap": [
         [
@@ -1715,7 +1717,7 @@
         [
           0,
           1,
-          46
+          47
         ],
         [
           0,
@@ -1885,7 +1887,7 @@
         [
           1,
           11,
-          8
+          9
         ],
         [
           1,
@@ -1925,7 +1927,7 @@
         [
           1,
           19,
-          19
+          20
         ],
         [
           1,
@@ -2020,7 +2022,7 @@
         [
           2,
           14,
-          10
+          11
         ],
         [
           2,
@@ -2135,7 +2137,7 @@
         [
           3,
           13,
-          25
+          26
         ],
         [
           3,
@@ -2150,7 +2152,7 @@
         [
           3,
           16,
-          19
+          20
         ],
         [
           3,
@@ -2160,7 +2162,7 @@
         [
           3,
           18,
-          29
+          30
         ],
         [
           3,
@@ -2245,7 +2247,7 @@
         [
           4,
           11,
-          14
+          15
         ],
         [
           4,
@@ -2280,7 +2282,7 @@
         [
           4,
           18,
-          14
+          16
         ],
         [
           4,
@@ -2350,7 +2352,7 @@
         [
           5,
           8,
-          8
+          9
         ],
         [
           5,
@@ -2395,7 +2397,7 @@
         [
           5,
           17,
-          17
+          18
         ],
         [
           5,
@@ -2455,7 +2457,7 @@
         [
           6,
           5,
-          3
+          4
         ],
         [
           6,
@@ -2480,7 +2482,7 @@
         [
           6,
           10,
-          6
+          7
         ],
         [
           6,
@@ -2552,26 +2554,25 @@
     },
     {
       "name": "projectbluefin/dakota",
-      "commits_30d": 91,
-      "commits_60d": 145,
-      "commits_365d": 1827,
-      "unique_human_authors_30d": 7,
-      "prs_merged_30d": 90,
-      "prs_merged_60d": 144,
-      "prs_merged_365d": 1160,
-      "issues_opened_30d": 120,
-      "issues_opened_60d": 158,
-      "issues_opened_365d": 595,
+      "commits_30d": 109,
+      "commits_60d": 163,
+      "commits_365d": 1855,
+      "unique_human_authors_30d": 8,
+      "prs_merged_30d": 109,
+      "prs_merged_60d": 162,
+      "prs_merged_365d": 1188,
+      "issues_opened_30d": 128,
+      "issues_opened_60d": 179,
+      "issues_opened_365d": 623,
       "bus_factor": 3,
-      "bus_factor_60d": 2,
+      "bus_factor_60d": 3,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 29,
-      "human_commits_30d": 62,
-      "human_commits_60d": 106,
-      "human_commits_365d": 1457,
-      "active_weeks_streak": 40,
+      "bot_commits_30d": 39,
+      "human_commits_30d": 70,
+      "human_commits_60d": 114,
+      "human_commits_365d": 1473,
+      "active_weeks_streak": 41,
       "weekly_commits_52w": [
-        0,
         0,
         0,
         0,
@@ -2622,16 +2623,17 @@
         9,
         2,
         32,
-        45
+        45,
+        28
       ],
       "commits_by_day_of_week": {
-        "Friday": 192,
+        "Friday": 206,
         "Monday": 181,
-        "Saturday": 291,
+        "Saturday": 293,
         "Sunday": 317,
-        "Thursday": 189,
-        "Tuesday": 169,
-        "Wednesday": 195
+        "Thursday": 192,
+        "Tuesday": 173,
+        "Wednesday": 200
       },
       "contribution_heatmap": [
         [
@@ -2957,7 +2959,7 @@
         [
           2,
           16,
-          8
+          9
         ],
         [
           2,
@@ -2977,7 +2979,7 @@
         [
           2,
           20,
-          2
+          5
         ],
         [
           2,
@@ -3012,7 +3014,7 @@
         [
           3,
           3,
-          4
+          5
         ],
         [
           3,
@@ -3067,7 +3069,7 @@
         [
           3,
           14,
-          7
+          9
         ],
         [
           3,
@@ -3077,12 +3079,12 @@
         [
           3,
           16,
-          6
+          7
         ],
         [
           3,
           17,
-          7
+          8
         ],
         [
           3,
@@ -3182,7 +3184,7 @@
         [
           4,
           13,
-          18
+          19
         ],
         [
           4,
@@ -3197,7 +3199,7 @@
         [
           4,
           16,
-          10
+          11
         ],
         [
           4,
@@ -3222,7 +3224,7 @@
         [
           4,
           21,
-          20
+          21
         ],
         [
           4,
@@ -3302,7 +3304,7 @@
         [
           5,
           13,
-          6
+          7
         ],
         [
           5,
@@ -3317,7 +3319,7 @@
         [
           5,
           16,
-          5
+          15
         ],
         [
           5,
@@ -3332,7 +3334,7 @@
         [
           5,
           19,
-          5
+          8
         ],
         [
           5,
@@ -3427,7 +3429,7 @@
         [
           6,
           14,
-          20
+          22
         ],
         [
           6,
@@ -3476,43 +3478,44 @@
         ]
       ],
       "issue_label_distribution": {
-        "area/desktop": 17,
-        "area/dx": 2,
-        "area/flatpak": 8,
-        "area/gaming": 7,
-        "area/hardware": 5,
-        "area/installer": 12,
+        "area/desktop": 18,
+        "area/dx": 1,
+        "area/flatpak": 9,
+        "area/gaming": 8,
+        "area/hardware": 10,
+        "area/installer": 10,
         "ci": 5,
-        "kind/bug": 74,
-        "kind/cleanup": 6,
-        "kind/feature": 14,
-        "needs-kind": 28,
-        "needs-triage": 70,
-        "triage/accepted": 50
+        "kind/bug": 80,
+        "kind/cleanup": 8,
+        "kind/documentation": 1,
+        "kind/feature": 21,
+        "kind/regression": 1,
+        "needs-kind": 23,
+        "needs-triage": 73,
+        "triage/accepted": 55
       }
     },
     {
       "name": "projectbluefin/common",
-      "commits_30d": 118,
-      "commits_60d": 216,
-      "commits_365d": 1460,
-      "unique_human_authors_30d": 16,
-      "prs_merged_30d": 118,
-      "prs_merged_60d": 215,
-      "prs_merged_365d": 897,
-      "issues_opened_30d": 77,
-      "issues_opened_60d": 135,
-      "issues_opened_365d": 719,
+      "commits_30d": 125,
+      "commits_60d": 254,
+      "commits_365d": 1452,
+      "unique_human_authors_30d": 15,
+      "prs_merged_30d": 125,
+      "prs_merged_60d": 253,
+      "prs_merged_365d": 920,
+      "issues_opened_30d": 98,
+      "issues_opened_60d": 154,
+      "issues_opened_365d": 748,
       "bus_factor": 6,
       "bus_factor_60d": 7,
-      "bus_factor_365d": 9,
-      "bot_commits_30d": 57,
-      "human_commits_30d": 61,
-      "human_commits_60d": 111,
-      "human_commits_365d": 1164,
-      "active_weeks_streak": 21,
+      "bus_factor_365d": 10,
+      "bot_commits_30d": 59,
+      "human_commits_30d": 66,
+      "human_commits_60d": 132,
+      "human_commits_365d": 1136,
+      "active_weeks_streak": 22,
       "weekly_commits_52w": [
-        50,
         15,
         86,
         33,
@@ -3563,16 +3566,17 @@
         30,
         15,
         33,
-        27
+        27,
+        44
       ],
       "commits_by_day_of_week": {
-        "Friday": 284,
-        "Monday": 148,
+        "Friday": 296,
+        "Monday": 150,
         "Saturday": 202,
-        "Sunday": 207,
+        "Sunday": 218,
         "Thursday": 216,
-        "Tuesday": 124,
-        "Wednesday": 186
+        "Tuesday": 126,
+        "Wednesday": 203
       },
       "contribution_heatmap": [
         [
@@ -3628,7 +3632,7 @@
         [
           0,
           10,
-          3
+          4
         ],
         [
           0,
@@ -3653,7 +3657,7 @@
         [
           0,
           15,
-          16
+          26
         ],
         [
           0,
@@ -3703,7 +3707,7 @@
         [
           1,
           1,
-          12
+          14
         ],
         [
           1,
@@ -3918,7 +3922,7 @@
         [
           2,
           20,
-          2
+          4
         ],
         [
           2,
@@ -3943,12 +3947,12 @@
         [
           3,
           1,
-          13
+          18
         ],
         [
           3,
           2,
-          5
+          7
         ],
         [
           3,
@@ -4028,7 +4032,7 @@
         [
           3,
           18,
-          12
+          22
         ],
         [
           3,
@@ -4233,7 +4237,7 @@
         [
           5,
           11,
-          13
+          15
         ],
         [
           5,
@@ -4253,7 +4257,7 @@
         [
           5,
           15,
-          34
+          44
         ],
         [
           5,
@@ -4417,62 +4421,65 @@
         ]
       ],
       "issue_label_distribution": {
-        "agent/ci-maintainer": 7,
+        "agent/ci-maintainer": 3,
         "agent/dedupe": 1,
-        "agent/reviewer": 9,
+        "agent/reviewer": 11,
         "agent/scanner": 16,
         "agent/sec-check": 1,
-        "approved-direction": 28,
+        "approved-direction": 45,
         "area/desktop": 3,
-        "area/dx": 2,
-        "area/flatpak": 1,
+        "area/dx": 3,
+        "area/flatpak": 2,
         "area/hardware": 1,
-        "ci": 1,
-        "epic": 1,
+        "blocked": 2,
+        "ci": 2,
         "good first issue": 3,
-        "help wanted": 9,
-        "hive/claimed-by-human": 5,
+        "help wanted": 12,
+        "hive/already-done": 1,
+        "hive/claimed-by-human": 3,
         "hive/claimed-by-scanner-2": 1,
-        "hive/likely-done": 6,
-        "hive/partially-addressed": 6,
-        "hive/verified-open": 1,
-        "kind/bug": 36,
-        "kind/cleanup": 2,
-        "kind/documentation": 5,
-        "kind/feature": 7,
-        "kind/security": 2,
-        "needs-human": 3,
-        "needs-kind": 25,
-        "needs-triage": 48,
-        "origin/governor": 6,
-        "priority/critical-urgent": 13,
+        "hive/likely-done": 14,
+        "hive/partially-addressed": 3,
+        "hive/waiting-on-pr": 1,
+        "hive/workflows-lane": 1,
+        "kind/bug": 49,
+        "kind/cleanup": 6,
+        "kind/documentation": 7,
+        "kind/feature": 6,
+        "kind/security": 3,
+        "needs-human": 4,
+        "needs-kind": 27,
+        "needs-triage": 55,
+        "origin/governor": 1,
+        "priority/critical-urgent": 17,
         "security": 1,
-        "stage/040-covered-by-pr": 10,
-        "triage/accepted": 25
+        "stage/015-triage-needed": 3,
+        "stage/040-covered-by-pr": 3,
+        "stage/stalled": 2,
+        "triage/accepted": 38
       }
     },
     {
       "name": "projectbluefin/finpilot",
-      "commits_30d": 212,
+      "commits_30d": 208,
       "commits_60d": 383,
-      "commits_365d": 1113,
-      "unique_human_authors_30d": 9,
-      "prs_merged_30d": 252,
-      "prs_merged_60d": 389,
-      "prs_merged_365d": 703,
-      "issues_opened_30d": 26,
-      "issues_opened_60d": 51,
+      "commits_365d": 1154,
+      "unique_human_authors_30d": 8,
+      "prs_merged_30d": 249,
+      "prs_merged_60d": 412,
+      "prs_merged_365d": 745,
+      "issues_opened_30d": 25,
+      "issues_opened_60d": 48,
       "issues_opened_365d": 160,
       "bus_factor": 5,
       "bus_factor_60d": 5,
       "bus_factor_365d": 5,
-      "bot_commits_30d": 190,
-      "human_commits_30d": 22,
-      "human_commits_60d": 57,
+      "bot_commits_30d": 188,
+      "human_commits_30d": 20,
+      "human_commits_60d": 55,
       "human_commits_365d": 519,
-      "active_weeks_streak": 29,
+      "active_weeks_streak": 30,
       "weekly_commits_52w": [
-        0,
         0,
         21,
         3,
@@ -4523,16 +4530,17 @@
         41,
         47,
         53,
-        53
+        53,
+        43
       ],
       "commits_by_day_of_week": {
-        "Friday": 212,
-        "Monday": 101,
-        "Saturday": 149,
-        "Sunday": 147,
-        "Thursday": 117,
-        "Tuesday": 209,
-        "Wednesday": 161
+        "Friday": 219,
+        "Monday": 109,
+        "Saturday": 152,
+        "Sunday": 151,
+        "Thursday": 121,
+        "Tuesday": 217,
+        "Wednesday": 168
       },
       "contribution_heatmap": [
         [
@@ -4553,7 +4561,7 @@
         [
           0,
           3,
-          10
+          11
         ],
         [
           0,
@@ -4568,7 +4576,7 @@
         [
           0,
           6,
-          15
+          16
         ],
         [
           0,
@@ -4618,7 +4626,7 @@
         [
           0,
           16,
-          4
+          5
         ],
         [
           0,
@@ -4628,7 +4636,7 @@
         [
           0,
           18,
-          11
+          12
         ],
         [
           0,
@@ -4673,7 +4681,7 @@
         [
           1,
           3,
-          4
+          7
         ],
         [
           1,
@@ -4688,7 +4696,7 @@
         [
           1,
           6,
-          14
+          15
         ],
         [
           1,
@@ -4703,7 +4711,7 @@
         [
           1,
           9,
-          4
+          5
         ],
         [
           1,
@@ -4718,7 +4726,7 @@
         [
           1,
           12,
-          9
+          10
         ],
         [
           1,
@@ -4748,7 +4756,7 @@
         [
           1,
           18,
-          10
+          11
         ],
         [
           1,
@@ -4773,7 +4781,7 @@
         [
           1,
           23,
-          1
+          2
         ],
         [
           2,
@@ -4808,7 +4816,7 @@
         [
           2,
           6,
-          17
+          18
         ],
         [
           2,
@@ -4823,7 +4831,7 @@
         [
           2,
           9,
-          4
+          5
         ],
         [
           2,
@@ -4838,7 +4846,7 @@
         [
           2,
           12,
-          8
+          9
         ],
         [
           2,
@@ -4853,7 +4861,7 @@
         [
           2,
           15,
-          8
+          9
         ],
         [
           2,
@@ -4868,7 +4876,7 @@
         [
           2,
           18,
-          26
+          27
         ],
         [
           2,
@@ -4883,7 +4891,7 @@
         [
           2,
           21,
-          30
+          33
         ],
         [
           2,
@@ -4898,7 +4906,7 @@
         [
           3,
           0,
-          11
+          12
         ],
         [
           3,
@@ -4913,7 +4921,7 @@
         [
           3,
           3,
-          12
+          14
         ],
         [
           3,
@@ -4928,7 +4936,7 @@
         [
           3,
           6,
-          17
+          18
         ],
         [
           3,
@@ -4943,7 +4951,7 @@
         [
           3,
           9,
-          6
+          7
         ],
         [
           3,
@@ -4973,7 +4981,7 @@
         [
           3,
           15,
-          10
+          11
         ],
         [
           3,
@@ -5003,7 +5011,7 @@
         [
           3,
           21,
-          10
+          11
         ],
         [
           3,
@@ -5033,7 +5041,7 @@
         [
           4,
           3,
-          3
+          5
         ],
         [
           4,
@@ -5048,7 +5056,7 @@
         [
           4,
           6,
-          15
+          16
         ],
         [
           4,
@@ -5078,7 +5086,7 @@
         [
           4,
           12,
-          13
+          14
         ],
         [
           4,
@@ -5138,7 +5146,7 @@
         [
           5,
           0,
-          7
+          10
         ],
         [
           5,
@@ -5168,7 +5176,7 @@
         [
           5,
           6,
-          16
+          17
         ],
         [
           5,
@@ -5228,7 +5236,7 @@
         [
           5,
           18,
-          18
+          19
         ],
         [
           5,
@@ -5243,7 +5251,7 @@
         [
           5,
           21,
-          11
+          13
         ],
         [
           5,
@@ -5288,7 +5296,7 @@
         [
           6,
           6,
-          26
+          27
         ],
         [
           6,
@@ -5348,7 +5356,7 @@
         [
           6,
           18,
-          7
+          8
         ],
         [
           6,
@@ -5363,7 +5371,7 @@
         [
           6,
           21,
-          12
+          13
         ],
         [
           6,
@@ -5383,7 +5391,7 @@
         "agent/reviewer": 5,
         "agent/scanner": 1,
         "agent/sec-check": 2,
-        "approved-direction": 13,
+        "approved-direction": 12,
         "area/ci": 3,
         "ci": 1,
         "help wanted": 7,
@@ -5394,35 +5402,33 @@
         "kind/bug": 3,
         "kind/cleanup": 4,
         "kind/documentation": 4,
-        "kind/feature": 1,
         "priority/important-soon": 1,
         "security": 2,
         "testing": 3,
-        "triage/accepted": 13
+        "triage/accepted": 12
       }
     },
     {
       "name": "projectbluefin/documentation",
-      "commits_30d": 515,
-      "commits_60d": 741,
-      "commits_365d": 2894,
-      "unique_human_authors_30d": 15,
-      "prs_merged_30d": 227,
-      "prs_merged_60d": 330,
-      "prs_merged_365d": 1064,
-      "issues_opened_30d": 48,
-      "issues_opened_60d": 74,
-      "issues_opened_365d": 235,
-      "bus_factor": 3,
+      "commits_30d": 577,
+      "commits_60d": 858,
+      "commits_365d": 2986,
+      "unique_human_authors_30d": 19,
+      "prs_merged_30d": 257,
+      "prs_merged_60d": 387,
+      "prs_merged_365d": 1112,
+      "issues_opened_30d": 62,
+      "issues_opened_60d": 89,
+      "issues_opened_365d": 253,
+      "bus_factor": 4,
       "bus_factor_60d": 3,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 232,
-      "human_commits_30d": 283,
-      "human_commits_60d": 453,
-      "human_commits_365d": 2439,
+      "bot_commits_30d": 274,
+      "human_commits_30d": 303,
+      "human_commits_60d": 508,
+      "human_commits_365d": 2464,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        30,
         33,
         121,
         35,
@@ -5473,16 +5479,17 @@
         98,
         75,
         173,
-        155
+        158,
+        129
       ],
       "commits_by_day_of_week": {
-        "Friday": 333,
-        "Monday": 631,
-        "Saturday": 580,
-        "Sunday": 782,
-        "Thursday": 484,
-        "Tuesday": 485,
-        "Wednesday": 539
+        "Friday": 345,
+        "Monday": 640,
+        "Saturday": 588,
+        "Sunday": 795,
+        "Thursday": 495,
+        "Tuesday": 496,
+        "Wednesday": 546
       },
       "contribution_heatmap": [
         [
@@ -5498,7 +5505,7 @@
         [
           0,
           2,
-          11
+          12
         ],
         [
           0,
@@ -5538,7 +5545,7 @@
         [
           0,
           10,
-          23
+          24
         ],
         [
           0,
@@ -5548,7 +5555,7 @@
         [
           0,
           12,
-          49
+          55
         ],
         [
           0,
@@ -5563,7 +5570,7 @@
         [
           0,
           15,
-          41
+          42
         ],
         [
           0,
@@ -5578,12 +5585,12 @@
         [
           0,
           18,
-          57
+          58
         ],
         [
           0,
           19,
-          87
+          88
         ],
         [
           0,
@@ -5593,7 +5600,7 @@
         [
           0,
           21,
-          60
+          62
         ],
         [
           0,
@@ -5608,7 +5615,7 @@
         [
           1,
           0,
-          58
+          60
         ],
         [
           1,
@@ -5623,7 +5630,7 @@
         [
           1,
           3,
-          2
+          3
         ],
         [
           1,
@@ -5643,7 +5650,7 @@
         [
           1,
           7,
-          5
+          7
         ],
         [
           1,
@@ -5688,7 +5695,7 @@
         [
           1,
           16,
-          31
+          32
         ],
         [
           1,
@@ -5703,7 +5710,7 @@
         [
           1,
           19,
-          46
+          48
         ],
         [
           1,
@@ -5718,7 +5725,7 @@
         [
           1,
           22,
-          48
+          49
         ],
         [
           1,
@@ -5803,7 +5810,7 @@
         [
           2,
           15,
-          26
+          27
         ],
         [
           2,
@@ -5828,27 +5835,27 @@
         [
           2,
           20,
-          18
+          19
         ],
         [
           2,
           21,
-          21
+          22
         ],
         [
           2,
           22,
-          40
+          41
         ],
         [
           2,
           23,
-          39
+          46
         ],
         [
           3,
           0,
-          32
+          35
         ],
         [
           3,
@@ -5858,7 +5865,7 @@
         [
           3,
           2,
-          29
+          30
         ],
         [
           3,
@@ -5868,17 +5875,17 @@
         [
           3,
           4,
-          19
+          20
         ],
         [
           3,
           5,
-          16
+          17
         ],
         [
           3,
           6,
-          6
+          7
         ],
         [
           3,
@@ -5983,7 +5990,7 @@
         [
           4,
           3,
-          5
+          6
         ],
         [
           4,
@@ -5998,7 +6005,7 @@
         [
           4,
           6,
-          3
+          4
         ],
         [
           4,
@@ -6043,12 +6050,12 @@
         [
           4,
           15,
-          26
+          29
         ],
         [
           4,
           16,
-          29
+          30
         ],
         [
           4,
@@ -6058,12 +6065,12 @@
         [
           4,
           18,
-          27
+          28
         ],
         [
           4,
           19,
-          21
+          24
         ],
         [
           4,
@@ -6073,7 +6080,7 @@
         [
           4,
           21,
-          42
+          43
         ],
         [
           4,
@@ -6088,7 +6095,7 @@
         [
           5,
           0,
-          10
+          11
         ],
         [
           5,
@@ -6138,12 +6145,12 @@
         [
           5,
           10,
-          27
+          28
         ],
         [
           5,
           11,
-          15
+          16
         ],
         [
           5,
@@ -6153,7 +6160,7 @@
         [
           5,
           13,
-          11
+          12
         ],
         [
           5,
@@ -6163,37 +6170,37 @@
         [
           5,
           15,
-          13
+          14
         ],
         [
           5,
           16,
-          12
+          13
         ],
         [
           5,
           17,
-          12
+          14
         ],
         [
           5,
           18,
-          17
+          18
         ],
         [
           5,
           19,
-          16
+          17
         ],
         [
           5,
           20,
-          34
+          35
         ],
         [
           5,
           21,
-          29
+          30
         ],
         [
           5,
@@ -6253,7 +6260,7 @@
         [
           6,
           9,
-          20
+          21
         ],
         [
           6,
@@ -6263,12 +6270,12 @@
         [
           6,
           11,
-          21
+          22
         ],
         [
           6,
           12,
-          30
+          32
         ],
         [
           6,
@@ -6283,7 +6290,7 @@
         [
           6,
           15,
-          42
+          43
         ],
         [
           6,
@@ -6298,7 +6305,7 @@
         [
           6,
           18,
-          38
+          39
         ],
         [
           6,
@@ -6313,12 +6320,12 @@
         [
           6,
           21,
-          26
+          27
         ],
         [
           6,
           22,
-          23
+          24
         ],
         [
           6,
@@ -6329,37 +6336,41 @@
       "issue_label_distribution": {
         "agent/architect": 1,
         "agent/ci-maintainer": 1,
-        "agent/quality": 4,
-        "agent/reviewer": 16,
-        "agent/scanner": 1,
-        "agent/sec-check": 2,
-        "approved-direction": 17,
+        "agent/quality": 6,
+        "agent/reviewer": 26,
+        "agent/scanner": 2,
+        "agent/sec-check": 3,
+        "approved-direction": 18,
         "architecture": 1,
         "ci": 1,
-        "epic": 1,
-        "good first issue": 1,
-        "has-open-pr": 1,
-        "help wanted": 8,
+        "good first issue": 2,
+        "help wanted": 12,
         "hive/already-done": 2,
+        "hive/claimed-by-human": 1,
         "hive/claimed-by-scanner": 3,
         "hive/claimed-by-scanner-2": 1,
         "hive/claimed-by-scanner-4": 1,
         "hive/likely-done": 11,
+        "hive/partially-addressed": 2,
         "hive/re-authored": 1,
-        "hive/workflows-lane": 2,
-        "kind/bug": 9,
+        "hive/workflows-lane": 3,
+        "kind/bug": 10,
         "kind/cleanup": 4,
-        "kind/documentation": 3,
+        "kind/documentation": 5,
         "kind/feature": 1,
         "kind/security": 1,
+        "kind/tech-debt": 1,
         "needs-human": 1,
+        "needs-triage": 1,
         "priority/critical-urgent": 1,
         "regression-risk": 1,
-        "security": 2,
-        "stage/045-needs-decision": 1,
+        "security": 3,
+        "stage/015-triage-needed": 1,
+        "stage/040-covered-by-pr": 2,
+        "stage/stalled": 1,
         "tech-debt": 1,
-        "testing": 3,
-        "triage/accepted": 17
+        "testing": 5,
+        "triage/accepted": 18
       }
     },
     {
@@ -6383,7 +6394,6 @@
       "human_commits_365d": 45,
       "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        0,
         0,
         0,
         0,
@@ -6422,6 +6432,7 @@
         1,
         2,
         1,
+        0,
         0,
         0,
         0,
@@ -7320,7 +7331,6 @@
         0,
         0,
         0,
-        0,
         40,
         198,
         50,
@@ -7331,6 +7341,7 @@
         1,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -8218,26 +8229,25 @@
     },
     {
       "name": "projectbluefin/iso",
-      "commits_30d": 8,
+      "commits_30d": 7,
       "commits_60d": 8,
       "commits_365d": 131,
       "unique_human_authors_30d": 2,
-      "prs_merged_30d": 7,
+      "prs_merged_30d": 6,
       "prs_merged_60d": 7,
       "prs_merged_365d": 55,
-      "issues_opened_30d": 17,
+      "issues_opened_30d": 16,
       "issues_opened_60d": 17,
       "issues_opened_365d": 29,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 3,
       "bot_commits_30d": 1,
-      "human_commits_30d": 7,
+      "human_commits_30d": 6,
       "human_commits_60d": 7,
       "human_commits_365d": 124,
       "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        0,
         0,
         2,
         7,
@@ -8288,6 +8298,7 @@
         0,
         1,
         6,
+        0,
         0
       ],
       "commits_by_day_of_week": {
@@ -9145,26 +9156,25 @@
     },
     {
       "name": "projectbluefin/website",
-      "commits_30d": 233,
-      "commits_60d": 305,
-      "commits_365d": 1701,
-      "unique_human_authors_30d": 9,
-      "prs_merged_30d": 108,
-      "prs_merged_60d": 145,
-      "prs_merged_365d": 376,
-      "issues_opened_30d": 23,
-      "issues_opened_60d": 39,
-      "issues_opened_365d": 160,
-      "bus_factor": 4,
+      "commits_30d": 198,
+      "commits_60d": 340,
+      "commits_365d": 1748,
+      "unique_human_authors_30d": 10,
+      "prs_merged_30d": 92,
+      "prs_merged_60d": 160,
+      "prs_merged_365d": 398,
+      "issues_opened_30d": 18,
+      "issues_opened_60d": 38,
+      "issues_opened_365d": 163,
+      "bus_factor": 5,
       "bus_factor_60d": 3,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 150,
-      "human_commits_30d": 83,
+      "bot_commits_30d": 130,
+      "human_commits_30d": 68,
       "human_commits_60d": 133,
-      "human_commits_365d": 1457,
-      "active_weeks_streak": 23,
+      "human_commits_365d": 1465,
+      "active_weeks_streak": 24,
       "weekly_commits_52w": [
-        1,
         0,
         6,
         8,
@@ -9215,16 +9225,17 @@
         94,
         43,
         47,
-        41
+        41,
+        48
       ],
       "commits_by_day_of_week": {
-        "Friday": 268,
-        "Monday": 516,
-        "Saturday": 293,
-        "Sunday": 521,
-        "Thursday": 379,
-        "Tuesday": 307,
-        "Wednesday": 380
+        "Friday": 274,
+        "Monday": 519,
+        "Saturday": 297,
+        "Sunday": 527,
+        "Thursday": 384,
+        "Tuesday": 308,
+        "Wednesday": 381
       },
       "contribution_heatmap": [
         [
@@ -9290,7 +9301,7 @@
         [
           0,
           12,
-          37
+          39
         ],
         [
           0,
@@ -9315,7 +9326,7 @@
         [
           0,
           17,
-          34
+          35
         ],
         [
           0,
@@ -9335,7 +9346,7 @@
         [
           0,
           21,
-          32
+          35
         ],
         [
           0,
@@ -9350,7 +9361,7 @@
         [
           1,
           0,
-          74
+          75
         ],
         [
           1,
@@ -9365,7 +9376,7 @@
         [
           1,
           3,
-          13
+          14
         ],
         [
           1,
@@ -9380,7 +9391,7 @@
         [
           1,
           6,
-          2
+          3
         ],
         [
           1,
@@ -9470,7 +9481,7 @@
         [
           2,
           0,
-          39
+          40
         ],
         [
           2,
@@ -9650,7 +9661,7 @@
         [
           3,
           12,
-          14
+          15
         ],
         [
           3,
@@ -9745,7 +9756,7 @@
         [
           4,
           7,
-          7
+          8
         ],
         [
           4,
@@ -9805,7 +9816,7 @@
         [
           4,
           19,
-          29
+          32
         ],
         [
           4,
@@ -9815,7 +9826,7 @@
         [
           4,
           21,
-          13
+          14
         ],
         [
           4,
@@ -9835,7 +9846,7 @@
         [
           5,
           1,
-          8
+          9
         ],
         [
           5,
@@ -9860,7 +9871,7 @@
         [
           5,
           6,
-          4
+          6
         ],
         [
           5,
@@ -9905,7 +9916,7 @@
         [
           5,
           15,
-          26
+          27
         ],
         [
           5,
@@ -9925,12 +9936,12 @@
         [
           5,
           19,
-          7
+          8
         ],
         [
           5,
           20,
-          5
+          6
         ],
         [
           5,
@@ -9995,7 +10006,7 @@
         [
           6,
           9,
-          4
+          6
         ],
         [
           6,
@@ -10010,7 +10021,7 @@
         [
           6,
           12,
-          5
+          7
         ],
         [
           6,
@@ -10070,54 +10081,51 @@
       ],
       "issue_label_distribution": {
         "agent/architect": 2,
-        "agent/ci-maintainer": 4,
-        "agent/reviewer": 2,
-        "approved-direction": 10,
+        "agent/ci-maintainer": 1,
+        "agent/reviewer": 4,
+        "approved-direction": 7,
         "architecture": 1,
         "automation": 4,
+        "blocked": 2,
         "bug": 3,
         "ci": 1,
-        "epic": 1,
-        "good first issue": 2,
-        "help wanted": 5,
+        "help wanted": 4,
         "hive/already-done": 1,
-        "hive/claimed-by-scanner": 2,
-        "hive/likely-done": 2,
-        "hive/partially-addressed": 1,
+        "hive/claimed-by-scanner": 1,
+        "hive/likely-done": 1,
+        "hive/waiting-on-pr": 1,
         "hive/workflows-lane": 1,
-        "kind/bug": 7,
-        "kind/cleanup": 5,
+        "kind/bug": 3,
+        "kind/cleanup": 3,
+        "kind/documentation": 1,
         "kind/feature": 1,
-        "origin/governor": 3,
         "priority/critical-urgent": 1,
         "stage/040-covered-by-pr": 1,
-        "stage/045-needs-decision": 1,
         "tech-debt": 1,
-        "triage/accepted": 10
+        "triage/accepted": 6
       }
     },
     {
       "name": "ublue-os/aurora",
-      "commits_30d": 111,
-      "commits_60d": 197,
-      "commits_365d": 1252,
+      "commits_30d": 110,
+      "commits_60d": 205,
+      "commits_365d": 1245,
       "unique_human_authors_30d": 3,
-      "prs_merged_30d": 166,
-      "prs_merged_60d": 291,
-      "prs_merged_365d": 1499,
-      "issues_opened_30d": 31,
-      "issues_opened_60d": 56,
-      "issues_opened_365d": 235,
+      "prs_merged_30d": 161,
+      "prs_merged_60d": 301,
+      "prs_merged_365d": 1503,
+      "issues_opened_30d": 25,
+      "issues_opened_60d": 60,
+      "issues_opened_365d": 236,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 78,
-      "human_commits_30d": 33,
-      "human_commits_60d": 61,
-      "human_commits_365d": 441,
+      "bot_commits_30d": 79,
+      "human_commits_30d": 31,
+      "human_commits_60d": 65,
+      "human_commits_365d": 444,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        39,
         28,
         38,
         34,
@@ -10168,16 +10176,17 @@
         32,
         33,
         21,
-        15
+        15,
+        30
       ],
       "commits_by_day_of_week": {
-        "Friday": 538,
-        "Monday": 522,
-        "Saturday": 538,
-        "Sunday": 677,
-        "Thursday": 476,
-        "Tuesday": 507,
-        "Wednesday": 483
+        "Friday": 541,
+        "Monday": 523,
+        "Saturday": 542,
+        "Sunday": 683,
+        "Thursday": 482,
+        "Tuesday": 515,
+        "Wednesday": 486
       },
       "contribution_heatmap": [
         [
@@ -10188,7 +10197,7 @@
         [
           0,
           1,
-          18
+          19
         ],
         [
           0,
@@ -10198,7 +10207,7 @@
         [
           0,
           3,
-          46
+          47
         ],
         [
           0,
@@ -10218,7 +10227,7 @@
         [
           0,
           7,
-          31
+          33
         ],
         [
           0,
@@ -10238,7 +10247,7 @@
         [
           0,
           11,
-          23
+          25
         ],
         [
           0,
@@ -10318,7 +10327,7 @@
         [
           1,
           3,
-          39
+          40
         ],
         [
           1,
@@ -10438,12 +10447,12 @@
         [
           2,
           3,
-          31
+          32
         ],
         [
           2,
           4,
-          32
+          33
         ],
         [
           2,
@@ -10453,7 +10462,7 @@
         [
           2,
           6,
-          17
+          18
         ],
         [
           2,
@@ -10493,7 +10502,7 @@
         [
           2,
           14,
-          18
+          20
         ],
         [
           2,
@@ -10513,12 +10522,12 @@
         [
           2,
           18,
-          29
+          30
         ],
         [
           2,
           19,
-          32
+          34
         ],
         [
           2,
@@ -10618,12 +10627,12 @@
         [
           3,
           15,
-          21
+          22
         ],
         [
           3,
           16,
-          20
+          21
         ],
         [
           3,
@@ -10643,7 +10652,7 @@
         [
           3,
           20,
-          23
+          24
         ],
         [
           3,
@@ -10683,7 +10692,7 @@
         [
           4,
           4,
-          36
+          37
         ],
         [
           4,
@@ -10723,7 +10732,7 @@
         [
           4,
           12,
-          15
+          17
         ],
         [
           4,
@@ -10738,7 +10747,7 @@
         [
           4,
           15,
-          19
+          20
         ],
         [
           4,
@@ -10748,7 +10757,7 @@
         [
           4,
           17,
-          24
+          25
         ],
         [
           4,
@@ -10773,7 +10782,7 @@
         [
           4,
           22,
-          27
+          28
         ],
         [
           4,
@@ -10808,12 +10817,12 @@
         [
           5,
           5,
-          28
+          29
         ],
         [
           5,
           6,
-          31
+          32
         ],
         [
           5,
@@ -10858,7 +10867,7 @@
         [
           5,
           15,
-          33
+          34
         ],
         [
           5,
@@ -10923,7 +10932,7 @@
         [
           6,
           4,
-          30
+          31
         ],
         [
           6,
@@ -10968,7 +10977,7 @@
         [
           6,
           13,
-          23
+          24
         ],
         [
           6,
@@ -10988,12 +10997,12 @@
         [
           6,
           17,
-          24
+          25
         ],
         [
           6,
           18,
-          38
+          39
         ],
         [
           6,
@@ -11022,37 +11031,34 @@
         ]
       ],
       "issue_label_distribution": {
-        "F45": 1,
+        "NEEDSINFO": 1,
         "bug": 1,
-        "future development": 1,
+        "future development": 3,
         "good first issue": 1,
-        "help wanted": 3,
-        "sub-issue": 2,
-        "upstream": 1
+        "help wanted": 2
       }
     },
     {
       "name": "get-aurora-dev/common",
       "commits_30d": 42,
-      "commits_60d": 60,
-      "commits_365d": 335,
+      "commits_60d": 67,
+      "commits_365d": 320,
       "unique_human_authors_30d": 4,
-      "prs_merged_30d": 42,
-      "prs_merged_60d": 60,
-      "prs_merged_365d": 254,
-      "issues_opened_30d": 3,
-      "issues_opened_60d": 7,
-      "issues_opened_365d": 25,
-      "bus_factor": 3,
+      "prs_merged_30d": 41,
+      "prs_merged_60d": 66,
+      "prs_merged_365d": 252,
+      "issues_opened_30d": 2,
+      "issues_opened_60d": 5,
+      "issues_opened_365d": 22,
+      "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 8,
-      "human_commits_30d": 34,
-      "human_commits_60d": 47,
-      "human_commits_365d": 274,
+      "bot_commits_30d": 9,
+      "human_commits_30d": 33,
+      "human_commits_60d": 53,
+      "human_commits_365d": 258,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        27,
         14,
         44,
         29,
@@ -11103,15 +11109,16 @@
         14,
         9,
         8,
+        8,
         8
       ],
       "commits_by_day_of_week": {
-        "Friday": 44,
+        "Friday": 47,
         "Monday": 32,
-        "Saturday": 75,
+        "Saturday": 78,
         "Sunday": 51,
         "Thursday": 56,
-        "Tuesday": 45,
+        "Tuesday": 47,
         "Wednesday": 38
       },
       "contribution_heatmap": [
@@ -11388,7 +11395,7 @@
         [
           2,
           6,
-          2
+          3
         ],
         [
           2,
@@ -11448,7 +11455,7 @@
         [
           2,
           18,
-          1
+          2
         ],
         [
           2,
@@ -11768,7 +11775,7 @@
         [
           5,
           10,
-          0
+          2
         ],
         [
           5,
@@ -11793,7 +11800,7 @@
         [
           5,
           15,
-          3
+          4
         ],
         [
           5,
@@ -11898,7 +11905,7 @@
         [
           6,
           12,
-          7
+          8
         ],
         [
           6,
@@ -11923,7 +11930,7 @@
         [
           6,
           17,
-          3
+          5
         ],
         [
           6,
@@ -11960,26 +11967,25 @@
     },
     {
       "name": "get-aurora-dev/iso",
-      "commits_30d": 16,
-      "commits_60d": 18,
-      "commits_365d": 103,
-      "unique_human_authors_30d": 3,
-      "prs_merged_30d": 16,
-      "prs_merged_60d": 18,
-      "prs_merged_365d": 88,
-      "issues_opened_30d": 16,
+      "commits_30d": 12,
+      "commits_60d": 21,
+      "commits_365d": 106,
+      "unique_human_authors_30d": 2,
+      "prs_merged_30d": 12,
+      "prs_merged_60d": 21,
+      "prs_merged_365d": 91,
+      "issues_opened_30d": 10,
       "issues_opened_60d": 16,
       "issues_opened_365d": 42,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 2,
       "bot_commits_30d": 0,
-      "human_commits_30d": 16,
-      "human_commits_60d": 18,
-      "human_commits_365d": 94,
-      "active_weeks_streak": 6,
+      "human_commits_30d": 12,
+      "human_commits_60d": 21,
+      "human_commits_365d": 97,
+      "active_weeks_streak": 7,
       "weekly_commits_52w": [
-        0,
         0,
         0,
         0,
@@ -12030,15 +12036,16 @@
         7,
         2,
         2,
-        4
+        4,
+        3
       ],
       "commits_by_day_of_week": {
-        "Friday": 17,
+        "Friday": 18,
         "Monday": 12,
         "Saturday": 8,
-        "Sunday": 15,
+        "Sunday": 16,
         "Thursday": 19,
-        "Tuesday": 14,
+        "Tuesday": 15,
         "Wednesday": 18
       },
       "contribution_heatmap": [
@@ -12075,7 +12082,7 @@
         [
           0,
           6,
-          1
+          2
         ],
         [
           0,
@@ -12305,7 +12312,7 @@
         [
           2,
           4,
-          0
+          1
         ],
         [
           2,
@@ -12720,7 +12727,7 @@
         [
           5,
           15,
-          0
+          1
         ],
         [
           5,
@@ -12890,26 +12897,25 @@
     },
     {
       "name": "ublue-os/bazzite",
-      "commits_30d": 149,
-      "commits_60d": 466,
-      "commits_365d": 2342,
-      "unique_human_authors_30d": 26,
-      "prs_merged_30d": 75,
-      "prs_merged_60d": 183,
-      "prs_merged_365d": 1004,
-      "issues_opened_30d": 174,
-      "issues_opened_60d": 325,
-      "issues_opened_365d": 1746,
-      "bus_factor": 7,
-      "bus_factor_60d": 5,
+      "commits_30d": 142,
+      "commits_60d": 375,
+      "commits_365d": 2299,
+      "unique_human_authors_30d": 23,
+      "prs_merged_30d": 73,
+      "prs_merged_60d": 161,
+      "prs_merged_365d": 1001,
+      "issues_opened_30d": 152,
+      "issues_opened_60d": 321,
+      "issues_opened_365d": 1745,
+      "bus_factor": 6,
+      "bus_factor_60d": 6,
       "bus_factor_365d": 8,
-      "bot_commits_30d": 17,
-      "human_commits_30d": 132,
-      "human_commits_60d": 409,
-      "human_commits_365d": 1967,
+      "bot_commits_30d": 18,
+      "human_commits_30d": 124,
+      "human_commits_60d": 338,
+      "human_commits_365d": 1927,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        72,
         23,
         53,
         16,
@@ -12960,16 +12966,17 @@
         36,
         34,
         25,
-        38
+        38,
+        31
       ],
       "commits_by_day_of_week": {
-        "Friday": 1096,
-        "Monday": 1352,
-        "Saturday": 897,
-        "Sunday": 1132,
-        "Thursday": 1194,
-        "Tuesday": 1229,
-        "Wednesday": 1171
+        "Friday": 1098,
+        "Monday": 1356,
+        "Saturday": 902,
+        "Sunday": 1139,
+        "Thursday": 1196,
+        "Tuesday": 1234,
+        "Wednesday": 1173
       },
       "contribution_heatmap": [
         [
@@ -13045,7 +13052,7 @@
         [
           0,
           14,
-          60
+          61
         ],
         [
           0,
@@ -13055,12 +13062,12 @@
         [
           0,
           16,
-          41
+          42
         ],
         [
           0,
           17,
-          52
+          53
         ],
         [
           0,
@@ -13070,7 +13077,7 @@
         [
           0,
           19,
-          75
+          77
         ],
         [
           0,
@@ -13090,7 +13097,7 @@
         [
           0,
           23,
-          83
+          85
         ],
         [
           1,
@@ -13185,7 +13192,7 @@
         [
           1,
           18,
-          62
+          63
         ],
         [
           1,
@@ -13205,12 +13212,12 @@
         [
           1,
           22,
-          75
+          77
         ],
         [
           1,
           23,
-          112
+          113
         ],
         [
           2,
@@ -13260,7 +13267,7 @@
         [
           2,
           9,
-          51
+          52
         ],
         [
           2,
@@ -13285,17 +13292,17 @@
         [
           2,
           14,
-          61
+          62
         ],
         [
           2,
           15,
-          68
+          69
         ],
         [
           2,
           16,
-          82
+          83
         ],
         [
           2,
@@ -13325,7 +13332,7 @@
         [
           2,
           22,
-          74
+          75
         ],
         [
           2,
@@ -13355,7 +13362,7 @@
         [
           3,
           4,
-          4
+          5
         ],
         [
           3,
@@ -13410,7 +13417,7 @@
         [
           3,
           15,
-          81
+          82
         ],
         [
           3,
@@ -13490,7 +13497,7 @@
         [
           4,
           7,
-          20
+          21
         ],
         [
           4,
@@ -13560,7 +13567,7 @@
         [
           4,
           21,
-          54
+          55
         ],
         [
           4,
@@ -13575,7 +13582,7 @@
         [
           5,
           0,
-          55
+          57
         ],
         [
           5,
@@ -13750,12 +13757,12 @@
         [
           6,
           11,
-          49
+          50
         ],
         [
           6,
           12,
-          27
+          30
         ],
         [
           6,
@@ -13765,7 +13772,7 @@
         [
           6,
           14,
-          50
+          51
         ],
         [
           6,
@@ -13819,24 +13826,23 @@
       "name": "ublue-os/bazzite-dx",
       "commits_30d": 1,
       "commits_60d": 7,
-      "commits_365d": 85,
+      "commits_365d": 81,
       "unique_human_authors_30d": 1,
       "prs_merged_30d": 0,
       "prs_merged_60d": 3,
-      "prs_merged_365d": 33,
-      "issues_opened_30d": 3,
-      "issues_opened_60d": 5,
-      "issues_opened_365d": 56,
+      "prs_merged_365d": 32,
+      "issues_opened_30d": 0,
+      "issues_opened_60d": 4,
+      "issues_opened_365d": 55,
       "bus_factor": 1,
       "bus_factor_60d": 2,
-      "bus_factor_365d": 3,
+      "bus_factor_365d": 2,
       "bot_commits_30d": 0,
       "human_commits_30d": 1,
       "human_commits_60d": 6,
-      "human_commits_365d": 71,
+      "human_commits_365d": 67,
       "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        4,
         0,
         0,
         0,
@@ -13885,6 +13891,7 @@
         1,
         0,
         1,
+        0,
         0,
         0,
         0
@@ -14744,26 +14751,25 @@
     },
     {
       "name": "ublue-os/main",
-      "commits_30d": 83,
-      "commits_60d": 210,
-      "commits_365d": 1311,
-      "unique_human_authors_30d": 1,
-      "prs_merged_30d": 84,
-      "prs_merged_60d": 210,
-      "prs_merged_365d": 1311,
+      "commits_30d": 73,
+      "commits_60d": 188,
+      "commits_365d": 1291,
+      "unique_human_authors_30d": 3,
+      "prs_merged_30d": 73,
+      "prs_merged_60d": 188,
+      "prs_merged_365d": 1291,
       "issues_opened_30d": 1,
-      "issues_opened_60d": 4,
-      "issues_opened_365d": 23,
-      "bus_factor": 1,
+      "issues_opened_60d": 3,
+      "issues_opened_365d": 22,
+      "bus_factor": 2,
       "bus_factor_60d": 3,
       "bus_factor_365d": 5,
-      "bot_commits_30d": 82,
-      "human_commits_30d": 1,
-      "human_commits_60d": 10,
-      "human_commits_365d": 40,
+      "bot_commits_30d": 68,
+      "human_commits_30d": 5,
+      "human_commits_60d": 12,
+      "human_commits_365d": 42,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        33,
         27,
         28,
         29,
@@ -14814,16 +14820,17 @@
         24,
         23,
         15,
-        15
+        15,
+        13
       ],
       "commits_by_day_of_week": {
-        "Friday": 396,
+        "Friday": 399,
         "Monday": 369,
-        "Saturday": 401,
+        "Saturday": 403,
         "Sunday": 380,
-        "Thursday": 382,
-        "Tuesday": 388,
-        "Wednesday": 360
+        "Thursday": 384,
+        "Tuesday": 391,
+        "Wednesday": 363
       },
       "contribution_heatmap": [
         [
@@ -15089,7 +15096,7 @@
         [
           2,
           4,
-          68
+          69
         ],
         [
           2,
@@ -15149,7 +15156,7 @@
         [
           2,
           16,
-          7
+          8
         ],
         [
           2,
@@ -15164,7 +15171,7 @@
         [
           2,
           19,
-          4
+          5
         ],
         [
           2,
@@ -15239,12 +15246,12 @@
         [
           3,
           10,
-          6
+          7
         ],
         [
           3,
           11,
-          2
+          3
         ],
         [
           3,
@@ -15254,7 +15261,7 @@
         [
           3,
           13,
-          5
+          6
         ],
         [
           3,
@@ -15334,7 +15341,7 @@
         [
           4,
           5,
-          39
+          40
         ],
         [
           4,
@@ -15384,7 +15391,7 @@
         [
           4,
           15,
-          4
+          5
         ],
         [
           4,
@@ -15434,7 +15441,7 @@
         [
           5,
           1,
-          51
+          52
         ],
         [
           5,
@@ -15444,12 +15451,12 @@
         [
           5,
           3,
-          75
+          76
         ],
         [
           5,
           4,
-          71
+          72
         ],
         [
           5,
@@ -15574,7 +15581,7 @@
         [
           6,
           5,
-          31
+          32
         ],
         [
           6,
@@ -15639,7 +15646,7 @@
         [
           6,
           18,
-          11
+          12
         ],
         [
           6,
@@ -15671,26 +15678,25 @@
     },
     {
       "name": "ublue-os/akmods",
-      "commits_30d": 23,
-      "commits_60d": 49,
-      "commits_365d": 184,
-      "unique_human_authors_30d": 4,
-      "prs_merged_30d": 22,
-      "prs_merged_60d": 48,
-      "prs_merged_365d": 182,
+      "commits_30d": 24,
+      "commits_60d": 53,
+      "commits_365d": 191,
+      "unique_human_authors_30d": 3,
+      "prs_merged_30d": 24,
+      "prs_merged_60d": 53,
+      "prs_merged_365d": 190,
       "issues_opened_30d": 1,
       "issues_opened_60d": 3,
       "issues_opened_365d": 18,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 4,
-      "bot_commits_30d": 12,
-      "human_commits_30d": 11,
-      "human_commits_60d": 29,
-      "human_commits_365d": 119,
-      "active_weeks_streak": 13,
+      "bot_commits_30d": 15,
+      "human_commits_30d": 9,
+      "human_commits_60d": 31,
+      "human_commits_365d": 123,
+      "active_weeks_streak": 14,
       "weekly_commits_52w": [
-        0,
         1,
         0,
         0,
@@ -15741,15 +15747,16 @@
         9,
         6,
         3,
-        3
+        3,
+        7
       ],
       "commits_by_day_of_week": {
-        "Friday": 65,
+        "Friday": 66,
         "Monday": 108,
-        "Saturday": 64,
+        "Saturday": 65,
         "Sunday": 72,
-        "Thursday": 80,
-        "Tuesday": 79,
+        "Thursday": 83,
+        "Tuesday": 81,
         "Wednesday": 52
       },
       "contribution_heatmap": [
@@ -16071,7 +16078,7 @@
         [
           2,
           15,
-          4
+          5
         ],
         [
           2,
@@ -16081,7 +16088,7 @@
         [
           2,
           17,
-          4
+          5
         ],
         [
           2,
@@ -16276,7 +16283,7 @@
         [
           4,
           8,
-          3
+          4
         ],
         [
           4,
@@ -16296,7 +16303,7 @@
         [
           4,
           12,
-          2
+          3
         ],
         [
           4,
@@ -16336,7 +16343,7 @@
         [
           4,
           20,
-          4
+          5
         ],
         [
           4,
@@ -16361,7 +16368,7 @@
         [
           5,
           1,
-          4
+          5
         ],
         [
           5,
@@ -16566,7 +16573,7 @@
         [
           6,
           18,
-          4
+          5
         ],
         [
           6,
@@ -16598,26 +16605,25 @@
     },
     {
       "name": "ublue-os/ucore",
-      "commits_30d": 20,
+      "commits_30d": 17,
       "commits_60d": 32,
       "commits_365d": 115,
       "unique_human_authors_30d": 3,
-      "prs_merged_30d": 21,
+      "prs_merged_30d": 17,
       "prs_merged_60d": 33,
       "prs_merged_365d": 115,
-      "issues_opened_30d": 7,
-      "issues_opened_60d": 10,
-      "issues_opened_365d": 43,
+      "issues_opened_30d": 8,
+      "issues_opened_60d": 11,
+      "issues_opened_365d": 45,
       "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 11,
-      "human_commits_30d": 9,
+      "bot_commits_30d": 9,
+      "human_commits_30d": 8,
       "human_commits_60d": 14,
       "human_commits_365d": 67,
-      "active_weeks_streak": 4,
+      "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        3,
         4,
         1,
         1,
@@ -16668,7 +16674,8 @@
         5,
         4,
         6,
-        5
+        5,
+        0
       ],
       "commits_by_day_of_week": {
         "Friday": 60,
@@ -17528,26 +17535,25 @@
     },
     {
       "name": "zirconium-dev/zirconium",
-      "commits_30d": 52,
-      "commits_60d": 75,
-      "commits_365d": 616,
-      "unique_human_authors_30d": 5,
-      "prs_merged_30d": 41,
-      "prs_merged_60d": 61,
-      "prs_merged_365d": 309,
+      "commits_30d": 56,
+      "commits_60d": 78,
+      "commits_365d": 571,
+      "unique_human_authors_30d": 4,
+      "prs_merged_30d": 45,
+      "prs_merged_60d": 67,
+      "prs_merged_365d": 308,
       "issues_opened_30d": 10,
-      "issues_opened_60d": 15,
-      "issues_opened_365d": 67,
+      "issues_opened_60d": 14,
+      "issues_opened_365d": 61,
       "bus_factor": 3,
       "bus_factor_60d": 3,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 15,
-      "human_commits_30d": 37,
-      "human_commits_60d": 53,
-      "human_commits_365d": 528,
-      "active_weeks_streak": 28,
+      "bot_commits_30d": 14,
+      "human_commits_30d": 42,
+      "human_commits_60d": 58,
+      "human_commits_365d": 485,
+      "active_weeks_streak": 29,
       "weekly_commits_52w": [
-        52,
         51,
         13,
         17,
@@ -17598,22 +17604,23 @@
         5,
         14,
         29,
-        1
+        1,
+        10
       ],
       "commits_by_day_of_week": {
-        "Friday": 122,
-        "Monday": 106,
-        "Saturday": 111,
-        "Sunday": 148,
+        "Friday": 125,
+        "Monday": 108,
+        "Saturday": 112,
+        "Sunday": 151,
         "Thursday": 80,
-        "Tuesday": 93,
+        "Tuesday": 94,
         "Wednesday": 78
       },
       "contribution_heatmap": [
         [
           0,
           0,
-          5
+          6
         ],
         [
           0,
@@ -17673,7 +17680,7 @@
         [
           0,
           12,
-          4
+          6
         ],
         [
           0,
@@ -17838,7 +17845,7 @@
         [
           1,
           21,
-          7
+          9
         ],
         [
           1,
@@ -17963,7 +17970,7 @@
         [
           2,
           22,
-          3
+          4
         ],
         [
           2,
@@ -18228,7 +18235,7 @@
         [
           5,
           3,
-          5
+          6
         ],
         [
           5,
@@ -18263,7 +18270,7 @@
         [
           5,
           10,
-          8
+          10
         ],
         [
           5,
@@ -18378,7 +18385,7 @@
         [
           6,
           9,
-          0
+          1
         ],
         [
           6,
@@ -18462,9 +18469,9 @@
       "prs_merged_30d": 24,
       "prs_merged_60d": 24,
       "prs_merged_365d": 30,
-      "issues_opened_30d": 11,
+      "issues_opened_30d": 12,
       "issues_opened_60d": 12,
-      "issues_opened_365d": 24,
+      "issues_opened_365d": 25,
       "bus_factor": 1,
       "bus_factor_60d": 1,
       "bus_factor_365d": 2,
@@ -18472,9 +18479,8 @@
       "human_commits_30d": 30,
       "human_commits_60d": 31,
       "human_commits_365d": 48,
-      "active_weeks_streak": 2,
+      "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        0,
         0,
         0,
         0,
@@ -18525,7 +18531,8 @@
         0,
         0,
         17,
-        22
+        22,
+        0
       ],
       "commits_by_day_of_week": {
         "Friday": 12,
@@ -19382,26 +19389,25 @@
     },
     {
       "name": "secureblue/secureblue",
-      "commits_30d": 61,
-      "commits_60d": 148,
-      "commits_365d": 685,
-      "unique_human_authors_30d": 9,
-      "prs_merged_30d": 61,
-      "prs_merged_60d": 147,
-      "prs_merged_365d": 727,
-      "issues_opened_30d": 22,
+      "commits_30d": 57,
+      "commits_60d": 139,
+      "commits_365d": 683,
+      "unique_human_authors_30d": 6,
+      "prs_merged_30d": 57,
+      "prs_merged_60d": 138,
+      "prs_merged_365d": 725,
+      "issues_opened_30d": 24,
       "issues_opened_60d": 51,
-      "issues_opened_365d": 347,
-      "bus_factor": 3,
+      "issues_opened_365d": 338,
+      "bus_factor": 2,
       "bus_factor_60d": 2,
       "bus_factor_365d": 4,
       "bot_commits_30d": 12,
-      "human_commits_30d": 49,
-      "human_commits_60d": 126,
-      "human_commits_365d": 537,
+      "human_commits_30d": 45,
+      "human_commits_60d": 118,
+      "human_commits_365d": 536,
       "active_weeks_streak": 52,
       "weekly_commits_52w": [
-        12,
         14,
         18,
         7,
@@ -19452,16 +19458,17 @@
         11,
         15,
         18,
-        13
+        13,
+        10
       ],
       "commits_by_day_of_week": {
-        "Friday": 292,
-        "Monday": 446,
-        "Saturday": 285,
-        "Sunday": 364,
+        "Friday": 293,
+        "Monday": 449,
+        "Saturday": 286,
+        "Sunday": 366,
         "Thursday": 312,
         "Tuesday": 333,
-        "Wednesday": 321
+        "Wednesday": 324
       },
       "contribution_heatmap": [
         [
@@ -19472,7 +19479,7 @@
         [
           0,
           1,
-          5
+          6
         ],
         [
           0,
@@ -19522,7 +19529,7 @@
         [
           0,
           11,
-          13
+          14
         ],
         [
           0,
@@ -19647,7 +19654,7 @@
         [
           1,
           12,
-          28
+          29
         ],
         [
           1,
@@ -19672,7 +19679,7 @@
         [
           1,
           17,
-          40
+          41
         ],
         [
           1,
@@ -19692,7 +19699,7 @@
         [
           1,
           21,
-          21
+          22
         ],
         [
           1,
@@ -19887,7 +19894,7 @@
         [
           3,
           12,
-          12
+          13
         ],
         [
           3,
@@ -19912,7 +19919,7 @@
         [
           3,
           17,
-          26
+          27
         ],
         [
           3,
@@ -19932,7 +19939,7 @@
         [
           3,
           21,
-          19
+          20
         ],
         [
           3,
@@ -20167,7 +20174,7 @@
         [
           5,
           20,
-          23
+          24
         ],
         [
           5,
@@ -20187,7 +20194,7 @@
         [
           6,
           0,
-          9
+          10
         ],
         [
           6,
@@ -20306,34 +20313,34 @@
         ]
       ],
       "issue_label_distribution": {
-        "bug": 5,
-        "enhancement": 1,
+        "bug": 6,
+        "enhancement": 2,
+        "good first issue": 1,
         "help wanted": 1,
         "upstream": 2
       }
     },
     {
       "name": "blue-build/base-images",
-      "commits_30d": 1,
+      "commits_30d": 0,
       "commits_60d": 5,
-      "commits_365d": 32,
+      "commits_365d": 31,
       "unique_human_authors_30d": 0,
-      "prs_merged_30d": 1,
+      "prs_merged_30d": 0,
       "prs_merged_60d": 3,
-      "prs_merged_365d": 20,
+      "prs_merged_365d": 19,
       "issues_opened_30d": 0,
       "issues_opened_60d": 3,
       "issues_opened_365d": 10,
-      "bus_factor": 0,
+      "bus_factor": 1,
       "bus_factor_60d": 2,
       "bus_factor_365d": 2,
-      "bot_commits_30d": 1,
+      "bot_commits_30d": 0,
       "human_commits_30d": 0,
       "human_commits_60d": 4,
-      "human_commits_365d": 26,
+      "human_commits_365d": 25,
       "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        1,
         5,
         4,
         0,
@@ -20382,6 +20389,7 @@
         3,
         1,
         1,
+        0,
         0,
         0,
         0
@@ -21250,7 +21258,7 @@
       "prs_merged_365d": 178,
       "issues_opened_30d": 0,
       "issues_opened_60d": 2,
-      "issues_opened_365d": 36,
+      "issues_opened_365d": 35,
       "bus_factor": 3,
       "bus_factor_60d": 1,
       "bus_factor_365d": 2,
@@ -21258,9 +21266,8 @@
       "human_commits_30d": 10,
       "human_commits_60d": 38,
       "human_commits_365d": 155,
-      "active_weeks_streak": 3,
+      "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        0,
         12,
         1,
         2,
@@ -21311,7 +21318,8 @@
         0,
         7,
         2,
-        1
+        1,
+        0
       ],
       "commits_by_day_of_week": {
         "Friday": 87,
@@ -22168,26 +22176,25 @@
     },
     {
       "name": "blue-build/modules",
-      "commits_30d": 6,
+      "commits_30d": 5,
       "commits_60d": 11,
-      "commits_365d": 58,
-      "unique_human_authors_30d": 3,
-      "prs_merged_30d": 2,
+      "commits_365d": 55,
+      "unique_human_authors_30d": 2,
+      "prs_merged_30d": 1,
       "prs_merged_60d": 5,
-      "prs_merged_365d": 37,
+      "prs_merged_365d": 35,
       "issues_opened_30d": 2,
       "issues_opened_60d": 5,
-      "issues_opened_365d": 34,
-      "bus_factor": 2,
+      "issues_opened_365d": 33,
+      "bus_factor": 1,
       "bus_factor_60d": 2,
-      "bus_factor_365d": 6,
+      "bus_factor_365d": 5,
       "bot_commits_30d": 0,
-      "human_commits_30d": 6,
+      "human_commits_30d": 5,
       "human_commits_60d": 11,
-      "human_commits_365d": 58,
+      "human_commits_365d": 55,
       "active_weeks_streak": 0,
       "weekly_commits_52w": [
-        4,
         2,
         2,
         9,
@@ -22238,6 +22245,7 @@
         0,
         4,
         1,
+        0,
         0
       ],
       "commits_by_day_of_week": {
@@ -23095,26 +23103,25 @@
     },
     {
       "name": "blue-build/github-action",
-      "commits_30d": 2,
-      "commits_60d": 4,
-      "commits_365d": 37,
-      "unique_human_authors_30d": 1,
-      "prs_merged_30d": 2,
-      "prs_merged_60d": 4,
-      "prs_merged_365d": 37,
+      "commits_30d": 7,
+      "commits_60d": 9,
+      "commits_365d": 39,
+      "unique_human_authors_30d": 2,
+      "prs_merged_30d": 7,
+      "prs_merged_60d": 9,
+      "prs_merged_365d": 39,
       "issues_opened_30d": 0,
       "issues_opened_60d": 1,
       "issues_opened_365d": 6,
-      "bus_factor": 1,
-      "bus_factor_60d": 2,
-      "bus_factor_365d": 4,
-      "bot_commits_30d": 1,
-      "human_commits_30d": 1,
-      "human_commits_60d": 2,
-      "human_commits_365d": 13,
-      "active_weeks_streak": 0,
+      "bus_factor": 2,
+      "bus_factor_60d": 3,
+      "bus_factor_365d": 3,
+      "bot_commits_30d": 4,
+      "human_commits_30d": 3,
+      "human_commits_60d": 4,
+      "human_commits_365d": 14,
+      "active_weeks_streak": 1,
       "weekly_commits_52w": [
-        3,
         0,
         0,
         1,
@@ -23165,13 +23172,14 @@
         0,
         2,
         0,
-        0
+        0,
+        5
       ],
       "commits_by_day_of_week": {
         "Friday": 13,
-        "Monday": 37,
+        "Monday": 40,
         "Saturday": 12,
-        "Sunday": 19,
+        "Sunday": 21,
         "Thursday": 16,
         "Tuesday": 18,
         "Wednesday": 24
@@ -23295,7 +23303,7 @@
         [
           0,
           23,
-          0
+          2
         ],
         [
           1,
@@ -23370,7 +23378,7 @@
         [
           1,
           14,
-          3
+          6
         ],
         [
           1,
@@ -24022,25 +24030,20 @@
     }
   ],
   "discussions_summary": {
-    "total_discussions_30d": 17,
-    "total_discussions_60d": 21,
-    "total_discussions_365d": 347,
-    "total_discussion_comments_30d": 19,
-    "total_discussion_comments_60d": 41,
-    "total_discussion_comments_365d": 732,
-    "unique_discussion_authors_30d": 15,
-    "unique_discussion_authors_60d": 18,
-    "unique_discussion_authors_365d": 198,
+    "total_discussions_30d": 11,
+    "total_discussions_60d": 19,
+    "total_discussions_365d": 338,
+    "total_discussion_comments_30d": 13,
+    "total_discussion_comments_60d": 38,
+    "total_discussion_comments_365d": 708,
+    "unique_discussion_authors_30d": 11,
+    "unique_discussion_authors_60d": 16,
+    "unique_discussion_authors_365d": 196,
     "answered_rate": 0,
     "weekly_trend": [
       {
-        "week": "2026-11-09",
-        "discussions": 4,
-        "comments": 6
-      },
-      {
         "week": "2026-11-16",
-        "discussions": 3,
+        "discussions": 1,
         "comments": 1
       },
       {
@@ -24062,31 +24065,31 @@
   },
   "pr_merge_time": {
     "p50_hours": 1.4,
-    "p95_hours": 119.5,
+    "p95_hours": 110.5,
     "monthly": [
       {
         "month": "2026-09",
         "p50_hours": 0.5,
-        "p95_hours": 153.1,
-        "pr_count": 422
+        "p95_hours": 98.2,
+        "pr_count": 283
       },
       {
         "month": "2026-10",
         "p50_hours": 1.4,
-        "p95_hours": 137.3,
-        "pr_count": 990
+        "p95_hours": 146.6,
+        "pr_count": 884
       },
       {
         "month": "2026-11",
         "p50_hours": 1.4,
-        "p95_hours": 118.2,
-        "pr_count": 1440
+        "p95_hours": 109.3,
+        "pr_count": 1395
       },
       {
         "month": "2026-12",
         "p50_hours": 1.6,
-        "p95_hours": 70,
-        "pr_count": 672
+        "p95_hours": 87.1,
+        "pr_count": 1003
       }
     ]
   }
